@@ -21,3 +21,6 @@ Open [Pipeline_Charging_Stations.ipynb](https://github.com/Sarra-Ouelhadj/Semant
 1. Run ```$ pip install -r requirements.txt```
 2. For Jupyter, run ```$ jupyter notebbok```
 3. Launch `Pipeline.ipynb` file
+
+## Publication
+- Sarra Ouelhadj, Pierre-Antoine Champin, Jérémy Gaillard. sETL: Outils ETL pour la construction de graphes de connaissances en exploitant la sémantique implicite des schémas de données. IC20 2024 - 35èmes journées francophones d’Ingénierie des Connaissances. Événement affilié à PFIA 2024 - Plate-Forme Intelligence Artificielle, Jul 2024, La Rochelle, France. [(Article)](https://inria.hal.science/hal-04635968)
